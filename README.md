@@ -1,4 +1,4 @@
-# PR2: Equipment Inventory and Order Fulfilment
+# Equipment Inventory and Order Fulfilment
 
 Programming assignment for subject Fundamentals of Programming.
 
